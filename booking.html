@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Theater Booking</title>
+  <script src="tailwindcss.js"></script>
+</head>
+
+<body class="bg-gray-100 p-6">
+  <div class="max-w-xl mx-auto bg-white p-6 rounded-xl shadow-md">
+
+    <h2 class="text-2xl font-bold mb-4 text-center">Theater Ticket Booking</h2>
+
+    <!-- USER INFO -->
+    <label class="block mb-1 font-semibold">Name</label>
+    <input id="name" class="rounded mb-1 border border-gray-300 p-2 w-full outline-none" type="text" />
+    <span class="text-red-600 text-sm mb-3 block"></span>
+
+    <label class="block mb-1 font-semibold">Phone</label>
+    <input id="phone" class="rounded mb-1 border border-gray-300 p-2 w-full outline-none mb-1" type="text" />
+    <span class="text-red-600 text-sm mb-3 block"></span>
+
+    <label class="block mb-1 font-semibold">Email</label>
+    <input id="email" class="rounded mb-1 border border-gray-300 p-2 w-full outline-none mb-1" type="email" />
+    <span class="text-red-600 text-sm mb-3 block"></span>
+
+    <!-- PERFORMANCE -->
+    <label class="block mb-1 font-semibold">Select Performance</label>
+    <select id="selectPerformance" class="rounded mb-1 border border-gray-300 p-2 w-full outline-none mb-1"></select>
+    <span class="text-red-600 text-sm mb-3 block"></span>
+
+    <!-- TICKET TYPE -->
+    <label class="block mb-1 font-semibold">Ticket Type</label>
+    <select id="ticketType" class="rounded mb-1 border border-gray-300 p-2 w-full outline-none mb-1">
+      <option value="">-- Select --</option>
+      <option value="Standard">Standard (₦5000)</option>
+      <option value="VIP">VIP (₦10000)</option>
+    </select>
+    <span class="text-red-600 text-sm mb-3 block"></span>
+
+    <!-- TICKET COUNT -->
+    <label class="block mb-1 font-semibold">Number of Tickets</label>
+    <input id="ticketNumber" class="rounded mb-1 border border-gray-300 p-2 w-full outline-none mb-1" type="number" min="1" />
+    <span class="text-red-600 text-sm mb-3 block"></span>
+
+    <!-- SEATS -->
+    <h3 class="text-xl font-semibold mt-4 mb-2">Select Seats</h3>
+    <div id="seatContainer" class="grid grid-cols-10 gap-2 border border-gray-200 outline-none"></div>
+    <span class="text-red-600 text-sm mb-3 block"></span>
+
+    <!-- BUTTON -->
+    <button id="bookBtn"
+      class="w-full bg-blue-600 text-white p-3 rounded-lg font-semibold mt-5 hover:bg-blue-700 transition">
+      Book Ticket
+    </button>
+
+    <!-- SUMMARY -->
+    <div id="summary" class="mt-6 bg-gray-50 p-4 "></div>
+  </div>
+
+  <script src="./booking.js"></script>
+</body>
+</html>
